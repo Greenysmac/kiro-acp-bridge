@@ -9,7 +9,7 @@ Status: works with kiro-cli 2.16.2 and ACP protocol v1, tested on macOS. Linux s
 ## Requirements
 
 - Python 3.10 or newer
-- kiro-cli 2.16.2 or newer, signed in (`kiro-cli login`)
+- kiro-cli 2.16.2 or newer, signed in (`kiro-cli login`). Install it from Kiro's installation page: https://kiro.dev/docs/getting-started/installation/
 - An MCP client such as Claude Code
 
 ## Install
